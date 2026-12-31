@@ -142,7 +142,7 @@ Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanket
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
 
-📧 **Email:** YOUR_EMAIL_ADDRESS
+📧 **Email:** dikesanket15@gmail.com
 
 ------------------------------------------------------------------------
 
