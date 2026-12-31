@@ -140,9 +140,9 @@ Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanket
 
 [![GitHub](https://img.shields.io/badge/GitHub-sanketdike2005-181717?style=for-the-badge&logo=github)](https://github.com/sanketdike2005)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/sanket-dike-b9671b2baL)
 
-📧 **Email:** dikesanket15@gmail.com
+📧 **Email:** YOUR_EMAIL_ADDRESS
 
 ------------------------------------------------------------------------
 
